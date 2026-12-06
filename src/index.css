@@ -1,0 +1,15 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5ff;
+}
+
+button {
+  transition: 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #6352df;
+  border-color: #6352df;
+}

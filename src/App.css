@@ -1,0 +1,105 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  background: #222;
+  color: white;
+  padding: 20px 50px;
+}
+
+.contact-page {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f5f5ff;
+  min-height: 90vh;
+}
+
+.contact-page h1 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.feedback-container {
+  background: white;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.feedback-container h2 {
+  margin-bottom: 10px;
+  color: #6352df;
+}
+
+.feedback-container p {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.feedback-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.feedback-container input,
+.feedback-container textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.feedback-container textarea {
+  resize: vertical;
+}
+
+.feedback-container button,
+.thankyou-container button {
+  background: #6352df;
+  color: white;
+  padding: 13px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.feedback-container button:hover,
+.thankyou-container button:hover {
+  background: #4936bd;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  text-align: left;
+}
+
+.thankyou-container {
+  background: white;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 50px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.thankyou-container h2 {
+  color: #6352df;
+  margin-bottom: 15px;
+}
+
+.thankyou-container p {
+  margin-bottom: 25px;
+  color: #555;
+}
+
